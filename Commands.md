@@ -1,4 +1,4 @@
-Commands are used as shortcuts for long messages. If a message starts with the trigger then the message will be replaced with the Command.
+Commands are used as shortcuts for long messages. If a message starts with the "trigger" then the message will be replaced with the Command.
 
 #### Example
 Add Command `Hello chat :)` with the trigger `/hello`. Now typing `/hello` in chat will send `Hello chat :)` instead of `/hello`.
